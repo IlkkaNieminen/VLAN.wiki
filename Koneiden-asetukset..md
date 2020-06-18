@@ -20,6 +20,13 @@ Muille servereille (HSRV1 ja LSRV1) 1 & 2.
 
 Näiden asennukseen ei tarvita muuta, joten etene vain loppuun asennuksessa painamalla ``next`` ja ``install``
 
+### AD:n (YSRV) ja varaAD:n luonti.
+ 
+AD:n luonnissa, käytä ``Add new forest``, ja varaAD:n (TSRV1) luonnissa ``Add a domain controller to an existing domain``. Lisää "Domain" (firma.intra).
+
+
+
+
 Jokaiselle DHCP-serverille asennetaan oma ``Scope``. Käytä Server Managerin ``Tools`` valikkoa ja valitse ``DHCP``
 
 Luo serverille oma ``Scope`` toimialueen mukaan (Esim. Tuotanto) ``tsrv.firma.intra`` alle...
