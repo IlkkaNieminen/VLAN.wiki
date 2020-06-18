@@ -36,6 +36,18 @@ VLAN 30: Logistiikka.
 
 ... ja anna niille IP-osoitteet sekä aliverkon maski...
 
+![](https://github.com/IlkkaNieminen/VLAN/blob/master/putty_ukgpp5FLrV.png)
+
+Määritä portit eri käyttäjäryhmille:
+
+Hallinto, portit 1-5 untagged.
+
+Tuotanto, portit 10-15 untagged.
+
+Logistiikka, portit 20-24 untagged.
+
+Lisäksi portit 25 & 26 (Uplink ja Downlink) kaikkiin kohtiin Tagged...
+
 
 
 
