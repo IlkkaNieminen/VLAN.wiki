@@ -22,7 +22,19 @@ Valitse 2: Switch configuration...
 
 ![](https://github.com/IlkkaNieminen/VLAN/blob/master/putty_Qs1JvFP6hy.png)
 
-Valitse 8: Vlan menu...
+Valitse 8: VLAN menu...
+
+![](https://github.com/IlkkaNieminen/VLAN/blob/master/putty_d4pMDR08Gd.png)
+
+Luo uudet VLAN:t...
+
+VLAN 10: Hallinto.
+
+VLAN 20: Tuotanto.
+
+VLAN 30: Logistiikka.
+
+... ja anna niille IP-osoitteet sekä aliverkon maski...
 
 
 
