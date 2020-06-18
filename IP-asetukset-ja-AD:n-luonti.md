@@ -6,5 +6,7 @@ Valitse verkkokortin asetuksista IPv4 ja Properties...
 
 Valitse automaattinen IP-osoite ja DNS:aan AD:n IP-osoite...
 
+![](https://github.com/IlkkaNieminen/VLAN/blob/master/dllhost_Sx5jretsOm.png)
+
 
 
