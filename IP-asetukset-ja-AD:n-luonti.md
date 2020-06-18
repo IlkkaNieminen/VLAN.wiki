@@ -12,6 +12,8 @@ Muille servereille (HSRV1 ja LSRV1) 1 & 2.
 
 Näiden asennukseen ei tarvita muuta, joten etene vain loppuun asennuksessa painamalla ``next`` ja ``install``
 
+Jokaiselle DHCP-serverille asennetaan oma ``Scope``. Käytä Server Managerin ``Tools`` valikkoa ja valitse ``DHCP``
+
 ### Ota työasemien verkko-asetuksista automaattinen IP-haku käyttöön, jotta AD voi jakaa IP-osoitteet DHCP:n kautta.
 
 Valitse verkkokortin asetuksista IPv4 ja Properties...
