@@ -14,3 +14,5 @@ Aseta "Flow Control" tilaan None (3).
 
 ![](https://github.com/IlkkaNieminen/VLAN/blob/master/putty_lbKa3X9ReQ.png)
 
+Putty avaa yhteyden HP-kytkimen terminaaliin, joka avataan kahdella Enter-näppäimen painaluksella. Terminaaliin kirjoitetaan ``menu``, jolla päästään asetuksiin.
+
