@@ -1,4 +1,4 @@
-### Lisää AD-roolit servereille.
+### AD-roolien lisääminen servereille.
 
 Käytä Server managerissa ``Add roles and features``-toimintoa. Lisää servereihin seuraavat roolit:
 
