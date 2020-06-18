@@ -1,3 +1,11 @@
+##Servereiden ja työasemien IP- ja AD-asetukset.
+
+Ensimmäiseksi nimeä koneet uudelleen. Mene ``Ohjauspaneeli`` --> ``Järjestelmä ja suojaus`` --> ``Järjestelmä``.
+
+Valitse "Tietokoneen nimen, toimialueen ja työryhmän asetukset"- kohdasta ``Muuta asetuksia``.
+
+Vaihda koneen nimi (esim. TWS1), ja käynnistä kone uudelleen.
+
 ### AD-roolien lisääminen servereille.
 
 Käytä Server managerissa ``Add roles and features``-toimintoa. Lisää servereihin seuraavat roolit:
