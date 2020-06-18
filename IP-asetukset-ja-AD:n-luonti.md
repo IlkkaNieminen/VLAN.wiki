@@ -14,6 +14,10 @@ Näiden asennukseen ei tarvita muuta, joten etene vain loppuun asennuksessa pain
 
 Jokaiselle DHCP-serverille asennetaan oma ``Scope``. Käytä Server Managerin ``Tools`` valikkoa ja valitse ``DHCP``
 
+Luo serverille oma ``Scope`` toimialueen mukaan (Esim. Tuotanto) ``tsrv.firma.intra`` alle...
+
+![](https://github.com/IlkkaNieminen/VLAN/blob/master/mmc_XgEa5FSXPC.png)
+
 ### Ota työasemien verkko-asetuksista automaattinen IP-haku käyttöön, jotta AD voi jakaa IP-osoitteet DHCP:n kautta.
 
 Valitse verkkokortin asetuksista IPv4 ja Properties...
