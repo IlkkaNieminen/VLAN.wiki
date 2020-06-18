@@ -24,8 +24,9 @@ Näiden asennukseen ei tarvita muuta, joten etene vain loppuun asennuksessa pain
  
 AD:n luonnissa, käytä ``Add new forest``, ja varaAD:n (TSRV1) luonnissa ``Add a domain controller to an existing domain``. Lisää "Domain" (firma.intra).
 
+![](https://github.com/IlkkaNieminen/VLAN/blob/master/ServerManager_HZfcYjCHSg.png)
 
-
+### DHCP:n asetukset (Scope).
 
 Jokaiselle DHCP-serverille asennetaan oma ``Scope``. Käytä Server Managerin ``Tools`` valikkoa ja valitse ``DHCP``
 
