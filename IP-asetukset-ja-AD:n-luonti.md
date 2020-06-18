@@ -2,5 +2,9 @@
 
 Valitse verkkokortin asetuksista IPv4 ja Properties...
 
+![](https://github.com/IlkkaNieminen/VLAN/blob/master/dllhost_agn6IKqwaa.png)
+
+Valitse automaattinen IP-osoite ja DNS:aan AD:n IP-osoite...
+
 
 
