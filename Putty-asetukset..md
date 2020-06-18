@@ -1,8 +1,16 @@
-## Kytkimen konfigurointi PUTTY-sovelluksella.
+## HP Procurve 2626 konfigurointi PUTTY-sovelluksella.
 
 ### Ennen aloitusta, tarkista Windows:ta käytössä olevan COM-portin numero.
 
-Avaa Putty ja valitse "Serial".
+Avaa Putty ja valitse "Serial" (1).
 ## 
 ![](https://github.com/IlkkaNieminen/VLAN/blob/master/putty_HvYJTEBnPW.png)
+
+Valitse Serial-välilehti (1).
+
+Aseta COM-portin numero (2).
+
+Aseta "Flow Control" tilaan None (3).
+
+![](https://github.com/IlkkaNieminen/VLAN/blob/master/putty_lbKa3X9ReQ.png)
 
