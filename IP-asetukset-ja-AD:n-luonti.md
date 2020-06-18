@@ -1,3 +1,15 @@
+### Lisää AD-roolit servereille.
+
+Käytä Server managerissa ``Add roles and features``-toimintoa. Lisää servereihin seuraavat roolit:
+
+Lisää AD-serverille (YSRV) 1 ja 3.
+
+Lisää varaAD-serverille TSRV1 1, 2 ja 3.
+
+Muille servereille (HSRV1 ja LSRV1) 1 & 2.
+
+
+
 ### Ota työasemien verkko-asetuksista automaattinen IP-haku käyttöön, jotta AD voi jakaa IP-osoitteet DHCP:n kautta.
 
 Valitse verkkokortin asetuksista IPv4 ja Properties...
