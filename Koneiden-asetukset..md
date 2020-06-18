@@ -1,4 +1,4 @@
-##Servereiden ja työasemien IP- ja AD-asetukset.
+## Servereiden ja työasemien IP- ja AD-asetukset.
 
 Ensimmäiseksi nimeä koneet uudelleen. Mene ``Ohjauspaneeli`` --> ``Järjestelmä ja suojaus`` --> ``Järjestelmä``.
 
@@ -35,6 +35,12 @@ Valitse verkkokortin asetuksista IPv4 ja Properties...
 Valitse automaattinen IP-osoite ja DNS:aan AD:n IP-osoite...
 
 ![](https://github.com/IlkkaNieminen/VLAN/blob/master/dllhost_Sx5jretsOm.png)
+
+Mene työasemilla ohjauspaneelista samaan paikkaan, josta koneen nimi muutettiin.
+
+Vaihda toimialueeksi ``firma.intra``.
+
+Työasemat hakevat nyt servereiltä IP-osoitteet.
 
 
 
