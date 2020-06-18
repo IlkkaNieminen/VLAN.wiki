@@ -8,7 +8,9 @@ Lisää varaAD-serverille TSRV1 1, 2 ja 3.
 
 Muille servereille (HSRV1 ja LSRV1) 1 & 2.
 
+![](https://github.com/IlkkaNieminen/VLAN/blob/master/ServerManager_bLsGWJLVgl.png)
 
+Näiden asennukseen ei tarvita muuta, joten etene vain loppuun asennuksessa painamalla ``next`` ja ``install``
 
 ### Ota työasemien verkko-asetuksista automaattinen IP-haku käyttöön, jotta AD voi jakaa IP-osoitteet DHCP:n kautta.
 
