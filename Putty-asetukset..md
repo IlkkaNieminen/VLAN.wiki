@@ -16,3 +16,9 @@ Aseta "Flow Control" tilaan None (3).
 
 Putty avaa yhteyden HP-kytkimen terminaaliin, joka avataan kahdella Enter-näppäimen painaluksella. Terminaaliin kirjoitetaan ``menu``, jolla päästään asetuksiin.
 
+![](https://github.com/IlkkaNieminen/VLAN/blob/master/putty_cHSnPQ608Y.png)
+
+Valitse 2: Switch configuration...
+
+
+
