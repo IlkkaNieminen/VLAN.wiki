@@ -48,6 +48,8 @@ Logistiikka, portit 20-24 untagged.
 
 Lisäksi portit 25 & 26 (Uplink ja Downlink) kaikkiin kohtiin Tagged...
 
+![](https://github.com/IlkkaNieminen/VLAN/blob/master/putty_KKAo0TKoMW.png)
+
 
 
 
