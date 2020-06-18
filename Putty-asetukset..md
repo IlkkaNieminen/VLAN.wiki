@@ -20,5 +20,10 @@ Putty avaa yhteyden HP-kytkimen terminaaliin, joka avataan kahdella Enter-n√§pp√
 
 Valitse 2: Switch configuration...
 
+![](https://github.com/IlkkaNieminen/VLAN/blob/master/putty_Qs1JvFP6hy.png)
+
+Valitse 8: Vlan menu...
+
+
 
 
